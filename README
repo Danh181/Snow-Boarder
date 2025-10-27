@@ -1,0 +1,67 @@
+# 🌀 DustTrail Effect
+
+A simple **Unity 2D** project that adds a **dust trail effect** when the player touches or leaves the ground.  
+This feature enhances the sense of movement and realism in platformer or runner-style games.
+
+---
+
+## 👥 Team Members
+- **SE184453** - Đặng Thành Danh  
+- **SE184458** - Phạm Quốc Thái  
+- **SE184438** - Dương Minh Nhật  
+- **SE184359** - Trần Lê Nhật Viễn  
+- **SE184432** - Lê Hoàng Việt  
+- **QE180078** - Huỳnh Hữu Toàn  
+
+---
+
+## 📺 Video Tutorial
+👉 [Watch on YouTube](https://www.youtube.com/watch?v=M2HWCXOcTm4&t=5413s)
+
+---
+
+## 🎮 How It Works
+- When the player **collides with the ground**, a dust particle effect **starts playing**.  
+- When the player **leaves the ground**, the dust effect **stops**.  
+
+---
+## 📖 Game Manual
+
+### 🔹 Controls
+- ** ↑ ** : Speed Up
+- ** ↓ ** : Slow down
+- ** ← ** : Move Left  
+- ** → ** : Move Right  
+- **Space** : Jump
+- ** D ** : Dash
+- **M** : Rapid Fire Mode  
+- **T** : Toggle Music On/Off  
+- **P** : Pause Game  
+
+---
+
+### 🔹 Cheat Keys
+- **LeftShift + S** : Drop Player  
+- **LeftCtrl + LeftShift + I** : Immortal Mode  
+- **LeftCtrl + LeftShift + M** : Teleport to finsh line 
+- **LeftCtrl + LeftShift + K** : Fly mode  
+---
+
+## 🧩 Features
+- Smooth **dust emission** when landing or running.  
+- Fully controlled through Unity’s built-in `ParticleSystem`.  
+- Simple to integrate into any **2D platformer**.  
+- Clean and optimized C# code.
+
+---
+
+## 🛠 Requirements
+- **Unity 2021.3+** or newer  
+- Basic understanding of **2D physics** and **collisions**  
+
+---
+
+## 📌 Notes
+- Make sure your player object has both a **Rigidbody2D** and **Collider2D**.  
+- Use `CompareTag("Ground")` for better performance.  
+- You can customize the color, lifetime, and shape of the dust particles freely.
